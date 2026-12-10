@@ -5,6 +5,8 @@
 - Responder siempre en español.
 - El usuario está estudiando programación: explicar en palabras simples qué se hizo y por qué.
 - Revisar el código de terceros (skills, plugins, paquetes) antes de instalarlo.
+- No leer ni tocar el repo `cold-movers`: está en revisión de la NASA. Sigue así hasta que el
+  usuario diga que lo libera.
 
 ## El proyecto
 
@@ -39,3 +41,13 @@ Al terminar una sesión con algo que valga la pena recordar, agregar aquí una e
   gracias al script de configuración del entorno «Default», fijado al commit `18749d8` del repo
   Imbad0202/academic-research-skills. No se instaló `claude-mem`: en la nube su memoria se borra
   con el contenedor y envía toda la actividad a un modelo observador. Este archivo hace de memoria.
+- **2026-12-10** — Fuera de este repo (no se tocó su código): guías en PDF del «Taller de IA por
+  partes», Tomo 1 (red neuronal, cerebro, agente raw y arnés en 12 piezas, con 58 pruebas de
+  calibre y pieza patrón) y «Cuaderno de prompts» (ciclo de 5 prompts, revisiones R1–R7, hoja de
+  medición de 13 puntos). Las guías se entregan siempre en PDF. Se actualizó el skill
+  `taller-de-ordenes`; vive en `~/.claude/skills` del contenedor y no está en el script del entorno,
+  así que se pierde con la sesión (el usuario guarda el archivo `.skill`). Pendiente: Tomo 2
+  (tipos de redes: CNN y autoencoder; RAG en 8 arquitecturas; dos cerebros: revisor, rápido y
+  lento, codificador–decodificador) y hacer juntos la pieza 1 como ensayo.
+  Aprender CNN o autoencoders en el Tomo 2 no cambia la decisión de este proyecto de no usar
+  deep learning.

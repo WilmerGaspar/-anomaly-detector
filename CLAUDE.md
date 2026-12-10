@@ -50,7 +50,11 @@ Al terminar una sesión con algo que valga la pena recordar, agregar aquí una e
   entregó el Tomo 2 en PDF (piezas 13–30: CNN y autoencoder; RAG en 8 arquitecturas medidas con
   recall@3 y MRR; dos cerebros: revisor, rápido y lento, codificador–decodificador; 156 pruebas,
   subversión 38 de 38). Lección registrada: el autoencoder no pasó sus criterios con 20 semillas
-  nuevas (19 de 20) y PCA sí (20 de 20); seis arquitecturas de RAG empataron. Pendiente: hacer
-  juntos la pieza 1 como ensayo.
+  nuevas (19 de 20) y PCA sí (20 de 20); seis arquitecturas de RAG empataron. Después,
+  «Prompts listos, piso por piso» (PDF + 25 `.txt`): por piso, un prompt de fabricación (reglas
+  R1–R12, una pieza por paso, FICHA y alto hasta SIGUE / REPARA / ALTO) y uno de revisión (V1–V7,
+  con sabotaje); revisiones finales; A (arreglar), I (pedir mi veredicto) y C (corregir con él).
+  Se ensayaron corriendo cada comando con git y la pieza patrón; con OpenCode, NO CONCLUYENTE.
+  Pendiente: hacer juntos el piso 1 como ensayo.
   Aprender CNN o autoencoders en el Tomo 2 no cambia la decisión de este proyecto de no usar
   deep learning.
